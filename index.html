@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>Button Hover Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Button Hover Animation</h1>
+    <section class="examples" aria-label="Button hover animation examples">
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-1" type="button"><span>FILL LEFT</span></button></div>
+        <div class="code"><pre><code>.btn-1 span::before {
+  top: 0; bottom: 0; left: 0; width: 0%;
+}
+.btn-1:hover span::before {
+  width: 100%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-2" type="button"><span>FILL RIGHT</span></button></div>
+        <div class="code"><pre><code>.btn-2 span::before {
+  top: 0; bottom: 0; right: 0; width: 0%;
+}
+.btn-2:hover span::before {
+  width: 100%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-3" type="button"><span>FILL TOP</span></button></div>
+        <div class="code"><pre><code>.btn-3 span::before {
+  top: 0; left: 0; right: 0; height: 0%;
+}
+.btn-3:hover span::before {
+  height: 100%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-4" type="button"><span>FILL BOTTOM</span></button></div>
+        <div class="code"><pre><code>.btn-4 span::before {
+  bottom: 0; left: 0; right: 0; height: 0%;
+}
+.btn-4:hover span::before {
+  height: 100%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-5" type="button"><span>EXPAND HORIZONTAL</span></button></div>
+        <div class="code"><pre><code>.btn-5 span::before {
+  top: 0; bottom: 0; left: 50%; width: 0%;
+  transform: translateX(-50%);
+}
+.btn-5:hover span::before {
+  width: 100%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-6" type="button"><span>EXPAND VERTICAL</span></button></div>
+        <div class="code"><pre><code>.btn-6 span::before {
+  left: 0; right: 0; top: 50%; height: 0%;
+  transform: translateY(-50%);
+}
+.btn-6:hover span::before {
+  height: 100%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-7" type="button"><span>RADIAL FILL</span></button></div>
+        <div class="code"><pre><code>.btn-7 span::before {
+  top: 50%; left: 50%; width: 0; height: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.btn-7:hover span::before {
+  width: 400px; height: 400px;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-8" type="button"><span>SKEW RIGHT</span></button></div>
+        <div class="code"><pre><code>.btn-8 span::before {
+  top: 0; left: -150%; width: 150%; height: 100%;
+  transform: skewX(45deg);
+}
+.btn-8:hover span::before {
+  left: -20%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-9" type="button"><span>SKEW LEFT</span></button></div>
+        <div class="code"><pre><code>.btn-9 span::before {
+  top: 0; right: -150%; width: 150%; height: 100%;
+  transform: skewX(-45deg);
+}
+.btn-9:hover span::before {
+  right: -20%;
+}</code></pre></div>
+      </article>
+      <article class="example">
+        <div class="preview"><button class="demo-btn btn-10" type="button"><span>SPLIT DOORS</span></button></div>
+        <div class="code"><pre><code>.btn-10 span::before,
+.btn-10 span::after {
+  top: 0; bottom: 0; width: 0%;
+}
+.btn-10 span::before { left: 0; }
+.btn-10 span::after { right: 0; }
+.btn-10:hover span::before,
+.btn-10:hover span::after {
+  width: 50%;
+}</code></pre></div>
+      </article>
+    </section>
+    <p class="hint">Hover over each button to preview the animation. On touch screens, tap a button.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
